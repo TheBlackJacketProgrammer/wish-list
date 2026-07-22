@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="DELETE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description>Personal wish list application</description>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles>x_2166262_wish_l_0.user,x_2166262_wish_l_0.admin</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 04:46:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>af1151e48312c310ac865855eeaad3c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Wish List</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Wish List" source="x_2166262_wish_l_0">e2f7092483de8310ac865855eeaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Wish List">e2f7092483de8310ac865855eeaad38d</sys_scope>
+        <sys_update_name>sys_app_application_af1151e48312c310ac865855eeaad3c1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 04:46:05</sys_updated_on>
+        <title>Wish List</title>
+        <view_name/>
+    </sys_app_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Wish List">e2f7092483de8310ac865855eeaad38d</application>
+        <file_path/>
+        <instance_id>9ce8338efbca879c0921f633beefdc43</instance_id>
+        <instance_name>dev436862</instance_name>
+        <name>sys_app_application_af1151e48312c310ac865855eeaad3c1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category><description>Personal wish list application</description><device_type>browser</device_type><hint/><name/><order>100</order><roles>x_2166262_wish_l_0.user,x_2166262_wish_l_0.admin</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-22 04:46:05</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>af1151e48312c310ac865855eeaad3c1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Wish List</sys_name><sys_overrides/><sys_package display_value="Wish List" source="x_2166262_wish_l_0">e2f7092483de8310ac865855eeaad38d</sys_package><sys_policy/><sys_scope display_value="Wish List">e2f7092483de8310ac865855eeaad38d</sys_scope><sys_update_name>sys_app_application_af1151e48312c310ac865855eeaad3c1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-22 04:46:05</sys_updated_on><title>Wish List</title><view_name/></sys_app_application></record_update>]]></payload>
+        <payload_hash>1873504039</payload_hash>
+        <record_name>Wish List</record_name>
+        <reverted_from/>
+        <source>22f7092483de8310ac865855eeaad3ab</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 04:46:05</sys_created_on>
+        <sys_id>9c615de48312c310ac865855eeaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f88252b590000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 04:46:05</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>5c615de44d12c3102311e572a3251e1f</update_guid>
+        <update_guid_history>5c615de44d12c3102311e572a3251e1f:1873504039</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Wish List">f29151288312c310ac865855eeaad346</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 04:47:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_application">sys_app_application</sys_db_object>
+        <sys_id>16efc23371c84870a86d4c65db85ba10</sys_id>
+        <sys_metadata>af1151e48312c310ac865855eeaad3c1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Wish List</sys_name>
+        <sys_package display_value="Wish List" source="x_2166262_wish_l_0">e2f7092483de8310ac865855eeaad38d</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Wish List">e2f7092483de8310ac865855eeaad38d</sys_scope>
+        <sys_scope_delete display_value="">860ffdd1b04f4ce0a5ffbe62aa9d3410</sys_scope_delete>
+        <sys_update_name>sys_app_application_af1151e48312c310ac865855eeaad3c1</sys_update_name>
+        <sys_update_version display_value="sys_app_application_af1151e48312c310ac865855eeaad3c1">9c615de48312c310ac865855eeaad320</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 04:47:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
